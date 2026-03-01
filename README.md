@@ -80,7 +80,10 @@ This repository is part of the **Kubic + Dolet ecosystem**, aiming to explore:
 - High-performance scripting with Dolet
 
 ---
+## Screemshot
+<img width="2559" height="1394" alt="Screenshot_2025-12-15_073157" src="https://github.com/user-attachments/assets/e97e01e3-42a2-48eb-abb1-e0271fe6cec0" />
 
+---
 ## 📌 Notes
 
 - This is a learning and experimentation project
